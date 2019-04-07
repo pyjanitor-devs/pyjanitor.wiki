@@ -34,7 +34,7 @@ The biggest sore point for documentation lie with examples. We need contributors
 - Function docstrings
 - The examples directory as `.py` files or Jupyter notebooks.
 
-If you are feeling competent enough as both a technical contributor and a project shepherd, we'd love for you to lead the creation of an examples gallery, which would be an amazeballs contributions!
+If you are feeling competent enough as both a technical contributor and a project shepherd, we'd love for you to lead the creation of an examples gallery, which would be an amazeballs contribution!
 
 ## Current Function Enhancements
 
