@@ -9,7 +9,7 @@ The `pyjanitor` package has many places where your contributions can be valuable
 1. Test enhancements.
 1. New function contributions.
 
-In particular, because it is psychologically much easier to contribute new functions than it is to improve documentation of existing ones, at the SciPy 2019 sprints, a pre-requisite for making a new function contribution is to first substantially improve our docs. Doing so yields us a win-win proposition: 
+In particular, because it is psychologically much easier to contribute new functions than it is to improve documentation of existing ones, at the PyCon/SciPy 2019 sprints, a pre-requisite for making a new function contribution is to first substantially improve our docs. Doing so yields us a win-win proposition: 
 
 - you, the contributor, will have had a chance to go through the docs with a fine comb, and hence will have read through the docs properly to know what already has been contributed, and hence what doesn't need contributing;
 - we, the project, will have better documentation that can be shared with other users;
