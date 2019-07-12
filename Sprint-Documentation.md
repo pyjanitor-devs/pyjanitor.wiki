@@ -7,6 +7,7 @@ The `pyjanitor` package has many places where your contributions can be valuable
 1. Documentation contributions.
 1. Current function enhancements.
 1. Test enhancements.
+1. Other non-code enhancements (e.g. logo, social media, website)
 1. New function contributions.
 
 In particular, because it is psychologically much easier to contribute new functions than it is to improve documentation of existing ones, a pre-requisite for making a new function contribution is to first help us improve our docs. Doing so yields us a win-win proposition: 
@@ -21,7 +22,7 @@ In particular, because it is psychologically much easier to contribute new funct
 
 We know that users of a tool often have the best opinions on how and why a tool should be improved. Hence, we hope that you are at least a `pandas` user who desires a nice API that wraps routine, multi-line, and repetitive code that you write. 
 
-Experience with `git` is a must, and you should have gone through the `git` workshop provided right at the beginning of the sprints. We use a simple workflow, in which you branch off from `dev`, make your contribution back to `dev`. 
+Experience with `git` is a must, and you should have gone through the `git` workshop provided right at the beginning of the sprints. We use a simple workflow, usually called ["GitFlow"](https://datasift.github.io/gitflow/IntroducingGitFlow.html) in which you fork the repository, then in your fork, branch off from `dev`, and submit a pull request to make your contribution back to `dev`.
 
 # Contribution Types
 
