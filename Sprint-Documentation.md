@@ -1,15 +1,15 @@
 # Introduction
 
-Thank you for your interest in the SciPy 2019 pyjanitor sprint!
+Thank you for your interest in sprinting with the `pyjanitor` project!
 
-The `pyjanitor` package has many places where your contributions can be valuable for the broader PyData community. For this year's sprints, we are hoping for contributions that fall into one of the four categories, in order of priority:
+The `pyjanitor` package has many places where your contributions can be valuable for the broader PyData community. We are hoping for contributions that fall into one of the four categories, in order of priority:
 
 1. Documentation contributions.
 1. Current function enhancements.
 1. Test enhancements.
 1. New function contributions.
 
-In particular, because it is psychologically much easier to contribute new functions than it is to improve documentation of existing ones, at the PyCon/SciPy 2019 sprints, a pre-requisite for making a new function contribution is to first substantially improve our docs. Doing so yields us a win-win proposition: 
+In particular, because it is psychologically much easier to contribute new functions than it is to improve documentation of existing ones, a pre-requisite for making a new function contribution is to first help us improve our docs. Doing so yields us a win-win proposition: 
 
 - you, the contributor, will have had a chance to go through the docs with a fine comb, and hence will have read through the docs properly to know what already has been contributed, and hence what doesn't need contributing;
 - we, the project, will have better documentation that can be shared with other users;
@@ -31,10 +31,8 @@ Read on below for an elaboration on the kinds of contributions you could make un
 
 The biggest sore point for documentation lie with examples. We need contributors to contribute life-like examples for how functions are used, and insert them into:
 
-- Function docstrings
-- The examples directory as `.py` files or Jupyter notebooks.
-
-If you are feeling competent enough as both a technical contributor and a project shepherd, we'd love for you to lead the creation of an examples gallery, which would be an amazeballs contribution!
+- Either function docstrings
+- Or the examples directory as Jupyter notebooks.
 
 ## Current Function Enhancements
 
@@ -45,9 +43,9 @@ Our users have had ideas for enhancing existing functions, basically based on a 
 We could use increased testing. This can be accomplished in generally one of two ways:
 
 - Finding tests where we may have missed an edge case.
-- Converting example-based tests to property-based tests with Hypothesis.
+- Converting example-based tests to property-based tests with Hypothesis, where appropriate.
 
-Testing enhancements means you'll probably be spending more time thinking than writing code. This is completely normal.
+Testing enhancements means you'll probably be spending more time thinking than writing code. This is completely normal, and in fact good practice!
 
 ## New Functions
 
