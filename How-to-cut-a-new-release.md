@@ -84,6 +84,8 @@ Move everything "on deck" under a new header for the release.
 The file `.bumpversion.cfg` is the config file that tells `bumpversion`
 where it's supposed to look for version numbers to increment.
 
+Run the following command at the terminal:
+
 ```bash
 bumpversion --dry-run <PUT ONE OF: major, minor, patch> --allow-dirty --verbose
 ```
