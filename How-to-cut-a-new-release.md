@@ -132,7 +132,7 @@ git tag -a v<NEW VERSION HERE>
 ## Push changes with tags
 
 ```bash
-git push --tags
+git push && git push --tags
 ```
 
 ## Cut release to PyPI
