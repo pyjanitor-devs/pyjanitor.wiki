@@ -64,6 +64,16 @@ The build stage "Run all pyjanitor tests" should be passing on the `linux py37` 
 (These are the only two builds that reliably fail when asked to fail; the Windows one keeps passing regardless.)
 If the notebooks are failing, so be it.
 
+## Decide what the new version number will be.
+
+In `X.Y.Z`:
+
+- `X` is the major version number, change only when there are breaking user-facing changes.
+- `Y` is the minor version number, change only when functionality is added in a backwards compatible manner.
+- `Z` is the patch version number, change when unsure, by default, or when there's minor changes that don't break anything.
+
+While in the pre-1.x stage, we treat `Y` the same way as `X`.
+
 ## Modify the CHANGELOG appropriately
 
 Move everything "on deck" under a new header for the release.
