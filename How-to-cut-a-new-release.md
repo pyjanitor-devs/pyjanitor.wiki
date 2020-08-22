@@ -115,8 +115,15 @@ bumpversion <PUT ONE OF: major, minor, patch> --verbose
 If the pre-commit hooks error out, fix whatever needs fixing
 and re-commit the changes.
 
-Depending on whether tagging happened or not,
-you might need to tag the current commit after committing.
+Bumpversion is configured to automatically tag the release commit
+(with `tag = True` in `.bumpversion.cfg`).
+Verify that tagging is complete by typing in your terminal:
+
+```bash
+git tag | grep <new version number>
+```
+
+If the tag doesn't show up, then manually add a tag.
 
 ```bash
 git tag -a v<NEW VERSION HERE>
