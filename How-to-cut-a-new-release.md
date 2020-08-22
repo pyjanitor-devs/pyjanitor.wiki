@@ -96,12 +96,14 @@ To be clear, there should be **no angled brackets** when you execute the command
 
 Inspect the output to make sure the changes that will happen are all correct.
 
-## Commit any final changes
+## Commit changes made to the CHANGELOG
 
 ```bash
 git add .
-git commit -m "PUT YOUR COMMIT MESSAGE HERE"
+git commit -m "Update CHANGELOG for release <put version number here>"
 ```
+
+(No angled brackets, as usual!)
 
 ## _Actually_ run `bumpversion` with the appropriate version bump
 
