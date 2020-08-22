@@ -143,7 +143,7 @@ This should, in most cases, suffice:
 make release
 ```
 
-If it doesn't, open up the Makefile and execute each command in order.
+If it doesn't, open up the Makefile and execute each command in order under the `release` section.
 
 ## Now merge the release into `master`
 
