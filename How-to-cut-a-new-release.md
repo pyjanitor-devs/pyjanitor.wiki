@@ -92,6 +92,8 @@ cd /path/to/pyjanitor
 bumpversion --dry-run <PUT ONE OF: major, minor, patch> --allow-dirty --verbose
 ```
 
+To be clear, there should be **no angled brackets** when you execute the command.
+
 Inspect the output to make sure the changes that will happen are all correct.
 
 ## Commit any final changes
