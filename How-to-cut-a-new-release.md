@@ -1,5 +1,39 @@
 Notes for myself.
 
+## Pre-Setup: Make a `.pypirc` file.
+
+Shamelessly copied over from https://truveris.github.io/articles/configuring-pypirc/
+
+Make a `.pypirc` file:
+
+```bash
+touch ~/.pypirc
+```
+
+Now edit the file:
+
+```bash
+nano ~/.pypirc
+```
+
+Paste in the following block
+
+```text
+[distutils]
+    index-servers=
+        pypi
+        testpypi
+
+    [pypi]
+    username: brodan
+    password: xxxxxxxxxxxxxxxx
+
+    [testpypi]
+    repository: https://test.pypi.org/legacy/
+    username: brodan
+    password: yyyyyyyyyyyyyyyy
+```
+
 ## Make sure that all tests are passing on `dev`
 
 If there's anything not passing, it must be fixed before a release can be cut.
