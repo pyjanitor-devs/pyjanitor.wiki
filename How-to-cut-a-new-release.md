@@ -144,14 +144,3 @@ make release
 ```
 
 If it doesn't, open up the Makefile and execute each command in order under the `release` section.
-
-## Now merge the release into `master`
-
-`master` branch is where we keep an "archival" of all releases.
-Intent is sort of like a backup to the tags.
-
-```bash
-git checkout master
-git merge dev
-git push --tags
-```
