@@ -45,8 +45,12 @@ If you do releases from your local machine, you can take advantage of the `.pypi
 Be sure to set up the `conda` environment:
 
 ```bash
+# Change directory to cloned repo
 cd /path/to/pyjanitor  # change /path/to/pyjanitor to wherever you put cloned pyjanitor
-conda env create -f environment.yml
+# Create environment
+conda env create -f environment-dev.yml
+# Install pyjanitor into environment in development mode
+pip install -e .
 ```
 
 ## Make sure that all tests are passing on `dev`
