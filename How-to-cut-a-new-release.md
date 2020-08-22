@@ -49,6 +49,8 @@ Be sure to set up the `conda` environment:
 cd /path/to/pyjanitor  # change /path/to/pyjanitor to wherever you put cloned pyjanitor
 # Create environment
 conda env create -f environment-dev.yml
+# Activate the development environment:
+conda activate pyjanitor-dev
 # Install pyjanitor into environment in development mode
 pip install -e .
 ```
