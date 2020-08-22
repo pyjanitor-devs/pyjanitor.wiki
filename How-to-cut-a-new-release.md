@@ -2,6 +2,10 @@ Notes for myself.
 
 ## Pre-Setup: Make a `.pypirc` file.
 
+We're assuming that you're working on your local machine, and not in a dev container,
+as this step is intended to be a one-time setup per computer;
+if you're in a dev container, then skip over this step.
+
 Shamelessly copied over from https://truveris.github.io/articles/configuring-pypirc/
 
 Make a `.pypirc` file:
