@@ -20,18 +20,18 @@ Paste in the following block
 
 ```text
 [distutils]
-    index-servers=
-        pypi
-        testpypi
+index-servers=
+    pypi
+    testpypi
 
-    [pypi]
-    username: brodan
-    password: xxxxxxxxxxxxxxxx
+[pypi]
+username: brodan
+password: xxxxxxxxxxxxxxxx
 
-    [testpypi]
-    repository: https://test.pypi.org/legacy/
-    username: brodan
-    password: yyyyyyyyyyyyyyyy
+[testpypi]
+repository: https://test.pypi.org/legacy/
+username: brodan
+password: yyyyyyyyyyyyyyyy
 ```
 
 ## Make sure that all tests are passing on `dev`
