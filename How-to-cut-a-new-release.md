@@ -59,6 +59,10 @@ pip install -e .
 
 If there's anything not passing, it must be fixed before a release can be cut.
 
+On the GitHub main page for the repo, inspect the build status on Azure pipelines.
+All "unit tests" should be passing on the `linux py37` and `macOS py37` builds.
+If the notebooks are failing, so be it.
+
 ## Modify the CHANGELOG appropriately
 
 Move everything "on deck" under a new header for the release.
