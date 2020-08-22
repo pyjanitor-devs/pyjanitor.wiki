@@ -80,6 +80,10 @@ Move everything "on deck" under a new header for the release.
 
 ## Dry run `bumpversion` with the appropriate version bump
 
+`bumpversion` is a tool that will help you automatically increment version numbers in software.
+The file `.bumpversion.cfg` is the config file that tells `bumpversion`
+where it's supposed to look for version numbers to increment.
+
 ```bash
 bumpversion --dry-run <PUT ONE OF: major, minor, patch> --allow-dirty --verbose
 ```
