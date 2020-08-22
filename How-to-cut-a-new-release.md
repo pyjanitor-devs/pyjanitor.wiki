@@ -1,5 +1,3 @@
-Notes for myself.
-
 ## Pre-Setup: Make a `.pypirc` file.
 
 We're assuming that you're working on your local machine, and not in a dev container,
@@ -144,3 +142,5 @@ make release
 ```
 
 If it doesn't, open up the Makefile and execute each command in order under the `release` section.
+
+## _Voila_! We're done! :)
