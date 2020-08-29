@@ -26,11 +26,11 @@ index-servers=
     pypi
     testpypi
 
-[pypi]
+[pypi]  # this will be your pypi username and password
 username: brodan
 password: xxxxxxxxxxxxxxxx
 
-[testpypi]
+[testpypi] # pass in your pypi username and password here too
 repository: https://test.pypi.org/legacy/
 username: brodan
 password: yyyyyyyyyyyyyyyy
