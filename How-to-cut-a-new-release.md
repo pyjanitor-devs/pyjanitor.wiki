@@ -6,7 +6,7 @@ if you're in a dev container, then skip over this step.
 
 Shamelessly copied over from https://truveris.github.io/articles/configuring-pypirc/
 
-Make a `.pypirc` file:
+Make a `.pypirc` file at the root directory:
 
 ```bash
 touch ~/.pypirc
