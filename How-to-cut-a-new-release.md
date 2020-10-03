@@ -79,6 +79,8 @@ While in the pre-1.x stage, we treat `Y` the same way as `X`.
 
 ## Modify the CHANGELOG appropriately
 
+Make sure the current version is the last version before "new version (on deck)". If not, pull in the latest changes.
+
 Move everything "on deck" under a new header for the release.
 
 ## Dry run `bumpversion` with the appropriate version bump
