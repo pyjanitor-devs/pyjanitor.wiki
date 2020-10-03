@@ -62,8 +62,6 @@ git pull
 
 ## Make sure that all tests are passing on `dev`
 
-If there's anything not passing, it must be fixed before a release can be cut.
-
 On the GitHub main page for the repo, inspect the build status on Azure pipelines.
 The build stage "Run all pyjanitor tests" should be passing on the `linux py37` and `macOS py37` builds.
 (These are the only two builds that reliably fail when asked to fail; the Windows one keeps passing regardless.)
