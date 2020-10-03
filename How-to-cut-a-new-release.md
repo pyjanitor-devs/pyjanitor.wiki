@@ -108,6 +108,12 @@ git add .
 git commit -m "Update CHANGELOG for release <put version number here>"
 ```
 
+Make sure the repo status is clean:
+
+```bash
+git status
+```
+
 (No angled brackets, as usual!)
 
 ## _Actually_ run `bumpversion` with the appropriate version bump
