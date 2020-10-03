@@ -53,6 +53,13 @@ conda activate pyjanitor-dev
 pip install -e .
 ```
 
+## Make sure you have the latest commit of `dev` branch
+
+```bash
+git checkout dev
+git pull
+```
+
 ## Make sure that all tests are passing on `dev`
 
 If there's anything not passing, it must be fixed before a release can be cut.
